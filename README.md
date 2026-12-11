@@ -2,6 +2,9 @@
 
 **PanoView Extractor** is a native macOS Metal-accelerated tool for extracting rectilinear views from 360° panoramas, editing them in external software (e.g., Photoshop, Lightroom, Affinity), and seamlessly stitching the patched views back into the original panorama.
 
+<img width="772" height="957" alt="screen1" src="https://github.com/user-attachments/assets/70908c80-a083-4c0c-9bcb-f0462f8bea95" />
+<img width="772" height="957" alt="screen2" src="https://github.com/user-attachments/assets/ad5747cb-48bd-4d98-9889-5bd865488451" />
+
 ## Features
 
 - **Real-time Metal 360° Preview**: Interactive pan (drag) and zoom (scroll wheel, `Shift` to zoom in, `Cmd` to zoom out), plus precise numeric `Yaw`, `Pitch`, and `FoV` controls.
@@ -32,4 +35,6 @@ This compiles the Swift and Metal sources and creates `PanoView Extractor.app` i
 
 ## License
 
-MIT License — see [LICENSE](LICENSE). Copyright (c) 2026 FOTO360.
+MIT License — see [LICENSE](LICENSE).
+
+Copyright (c) 2026 FOTO360.
