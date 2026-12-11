@@ -1,4 +1,4 @@
-# PanoViewExtractor
+# PanoView Extractor
 
 **PanoView Extractor** is a native macOS Metal-accelerated tool for extracting rectilinear views from 360° panoramas, editing them in external software (e.g., Photoshop, Lightroom, Affinity), and seamlessly stitching the patched views back into the original panorama.
 
